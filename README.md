@@ -17,13 +17,13 @@ Kho mã nguồn này lưu toàn bộ chương trình điều khiển robot của
 
 | Họ và tên | Vai trò |
 |-----------|---------|
-| _(Tên thành viên)_ | Đội trưởng |
-| _(Tên thành viên)_ | Lập trình |
-| _(Tên thành viên)_ | Thiết kế cơ khí |
-| _(Tên thành viên)_ | Điện – điện tử |
-| _(Tên giáo viên)_ | Giáo viên hướng dẫn |
+| Chu Lê Huy | Đội trưởng |
+| Lê Nhật Long | Lập trình, thiết kế |
+| Cấn Văn Đức Vinh | Vibe Code, lên ý tưởng |
+| Nguyễn Duy Nghĩa | Cơ khí, lắp ráp |
+| Nguyễn Thị Hồng Hạnh | Giáo viên hướng dẫn |
 
-**Trường / Đơn vị:** _(Tên trường)_
+**Trường / Đơn vị:** Trường THCS Thạch Thất 1 – Phân hiệu chính
 
 ### 🎯 Mục tiêu của đội
 
@@ -114,13 +114,13 @@ This repository holds our robot's full control program, along with the libraries
 
 | Name | Role |
 |------|------|
-| _(Member name)_ | Team captain |
-| _(Member name)_ | Programmer |
-| _(Member name)_ | Mechanical design |
-| _(Member name)_ | Electronics |
-| _(Teacher name)_ | Mentor |
+| Chu Lê Huy | Team captain |
+| Lê Nhật Long | Programming, design |
+| Cấn Văn Đức Vinh | Vibe coding, ideas |
+| Nguyễn Duy Nghĩa | Mechanics, assembly |
+| Nguyễn Thị Hồng Hạnh | Mentor teacher |
 
-**School / Organization:** _(School name)_
+**School / Organization:** Thach That 1 Secondary School – Main Campus
 
 ### 🎯 Our goals
 
