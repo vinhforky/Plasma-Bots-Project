@@ -34,33 +34,10 @@ Kho mã nguồn này lưu toàn bộ chương trình điều khiển robot của
 
 ### 🛠️ Phần cứng
 
-| Thành phần | Mô tả |
-|------------|-------|
-| Vi điều khiển | Bo mạch tương thích Arduino |
-| Mạch điều khiển PWM | PCA9685 (giao tiếp I²C) – điều khiển động cơ và servo |
-| Động cơ | 4 động cơ DC |
-| Servo | 5 kênh servo (SERVO_1 → SERVO_5) |
-| Tay cầm | Tay cầm không dây PS2 |
-| Khác | Còi (buzzer), đèn LED, công tắc |
-
-**Sơ đồ kênh PWM trên PCA9685:**
-
-| Thiết bị | Kênh |
-|----------|------|
-| Động cơ 1 (A / B) | 2 / 3 |
-| Động cơ 2 (A / B) | 4 / 5 |
-| Động cơ 3 (A / B) | 7 / 6 |
-| Động cơ 4 (A / B) | 1 / 0 |
-| Servo 1 → 5 | 12, 11, 10, 9, 8 |
-
-**Chân kết nối tay cầm PS2:**
-
-| Tín hiệu | Chân |
-|----------|------|
-| DAT (DIN) | 7 |
-| CMD (DOUT) | 2 |
-| SEL (CS) | 10 |
-| CLK | 6 |
+- **Mạch điều khiển:** ThingBot
+- **Động cơ:** 4 motor TT vàng
+- **Servo:** điều khiển cơ cấu chấp hành
+- **Tay cầm:** PS2 không dây
 
 ### 🎮 Cách điều khiển
 
@@ -131,33 +108,10 @@ This repository holds our robot's full control program, along with the libraries
 
 ### 🛠️ Hardware
 
-| Component | Description |
-|-----------|-------------|
-| Microcontroller | Arduino-compatible board |
-| PWM driver | PCA9685 (I²C) – drives the motors and servos |
-| Motors | 4 DC motors |
-| Servos | 5 servo channels (SERVO_1 → SERVO_5) |
-| Controller | Wireless PS2 gamepad |
-| Other | Buzzer, LEDs, switch |
-
-**PCA9685 PWM channel map:**
-
-| Device | Channel |
-|--------|---------|
-| Motor 1 (A / B) | 2 / 3 |
-| Motor 2 (A / B) | 4 / 5 |
-| Motor 3 (A / B) | 7 / 6 |
-| Motor 4 (A / B) | 1 / 0 |
-| Servo 1 → 5 | 12, 11, 10, 9, 8 |
-
-**PS2 controller pins:**
-
-| Signal | Pin |
-|--------|-----|
-| DAT (DIN) | 7 |
-| CMD (DOUT) | 2 |
-| SEL (CS) | 10 |
-| CLK | 6 |
+- **Controller board:** ThingBot
+- **Motors:** 4 yellow TT motors
+- **Servo:** drives the robot's mechanism
+- **Controller:** wireless PS2 gamepad
 
 ### 🎮 Controls
 
