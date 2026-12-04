@@ -36,7 +36,6 @@ Kho mã nguồn này lưu toàn bộ chương trình điều khiển robot của
 
 - **Mạch điều khiển:** ThingBot
 - **Động cơ:** 4 motor TT vàng
-- **Servo:** điều khiển cơ cấu chấp hành
 - **Tay cầm:** PS2 không dây
 
 ### 🎮 Cách điều khiển
@@ -46,8 +45,6 @@ Kho mã nguồn này lưu toàn bộ chương trình điều khiển robot của
 | Cần trái – đẩy lên / xuống | Tiến / lùi |
 | Cần trái – đẩy trái / phải | Rẽ trái / rẽ phải |
 | Thả cần trái | Dừng |
-| Giữ nút **L2** | Servo 1 quay đến 90° |
-| Nhả nút **L2** | Servo 1 trở về 0° |
 
 ### 📁 Cấu trúc thư mục
 
@@ -110,7 +107,6 @@ This repository holds our robot's full control program, along with the libraries
 
 - **Controller board:** ThingBot
 - **Motors:** 4 yellow TT motors
-- **Servo:** drives the robot's mechanism
 - **Controller:** wireless PS2 gamepad
 
 ### 🎮 Controls
@@ -120,8 +116,6 @@ This repository holds our robot's full control program, along with the libraries
 | Left stick – up / down | Drive forward / backward |
 | Left stick – left / right | Turn left / right |
 | Release left stick | Stop |
-| Hold **L2** | Servo 1 moves to 90° |
-| Release **L2** | Servo 1 returns to 0° |
 
 ### 📁 Project structure
 
