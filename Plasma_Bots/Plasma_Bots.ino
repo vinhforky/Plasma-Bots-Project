@@ -212,5 +212,3 @@ void setup() {
 
 void loop() {
 }
-
-115200 baud
